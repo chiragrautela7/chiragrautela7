@@ -37,6 +37,7 @@ I am a detail-oriented **Data Analyst** with a BCA background from **Graphic Era
 | **[HR Employee Attrition Analysis](https://github.com/chiragrautela7/HR-Employee-Attrition-Analysis)** | Analyzed employee demographics, salary, and job satisfaction to identify key factors behind attrition. | Python, EDA, Statistical Analysis |
 | **[Revenue Leakage Billing Analysis](https://github.com/chiragrautela7/Revenue-Leakage-Billing-Analysis)** | Audited billing records to detect under-billing anomalies and recommend improvements to recover lost revenue. | Python, SQL, Data Auditing |
 | [Digital Banking Financial Intelligence](https://github.com/chiragrautela7/digital-banking-financial-intelligence) | Conducted digital banking data auditing and financial intelligence analysis using advanced SQL schemas and queries. | SQL, MySQL, Financial Intelligence |
+| [Manufacturing Intelligence Analytics](https://github.com/chiragrautela7/manufacturing-intelligence-analytics) ([Live Dashboard](https://chiragrautela7.github.io/manufacturing-intelligence-analytics/)) | Built an end-to-end manufacturing analytics pipeline and interactive web dashboard to track production KPIs, quality, downtime, and operational costs. | Python, SQL, MySQL, Power BI (DAX) |
 ---
 
 ### 📫 Connect With Me
